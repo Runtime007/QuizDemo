@@ -33,9 +33,30 @@ On first launch, the welcome screen opens the search page automatically. Try sea
 When a user types `char` and taps **Search**, a cache miss takes the following path. The same ViewModel handles the action and publishes the resulting state.
 
 ```text
-Request   Compose → Action → ViewModel → SearchSpecies → Repository → PokéAPI
-Response  PokéAPI → Repository → SpeciesPage → SearchSpecies → ViewModel
-Render    ViewModel → AtlasState → AtlasPageMapper → PageModel → Compose
+           user actions
+               │
+               ▼
+         UI / Compose
+               │
+             Action
+               ▼
+           ViewModel
+               │
+             UseCase
+               ▼
+           Repository
+               │
+           Network API
+               │
+               ▼
+            Business data
+               │
+               ▼
+           ViewModel
+               │
+            UI State
+               ▼
+         UI / Compose
 ```
 
 1. The search field sends `AtlasAction.Edit` as the user types and `AtlasAction.Submit` on submission. [AtlasViewModel](feature/src/main/kotlin/dev/pokeatlas/feature/AtlasViewModel.kt) sets the search status to `Loading` and calls `SearchSpecies`.
