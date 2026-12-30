@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "pages": [
+    {
+      "pageId": "search",
+      "header": [
+        { "id": "logo", "type": "BRAND" },
+        { "id": "search", "type": "SEARCH_BAR" }
+      ],
+      "modules": [
+        { "id": "intro", "type": "INTRO" },
+        { "id": "suggestions", "type": "SUGGESTIONS", "action": "SEARCH", "examples": ["pika", "char", "eevee"] },
+        { "id": "title", "type": "RESULTS_TITLE" },
+        { "id": "species", "type": "SPECIES_CARD" },
+        { "id": "loading", "type": "LOADING" },
+        { "id": "error", "type": "ERROR" },
+        { "id": "empty", "type": "EMPTY" },
+        { "id": "more", "type": "PAGINATION" }
+      ]
+    },
+    {
+      "pageId": "detail",
+      "header": [
+        { "id": "back", "type": "BACK" }
+      ],
+      "modules": [
+        { "id": "hero", "type": "POKEMON_HERO" },
+        { "id": "abilities", "type": "ABILITIES" }
+      ]
+    }
+  ]
+}

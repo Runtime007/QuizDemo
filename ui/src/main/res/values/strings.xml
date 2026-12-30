@@ -1,0 +1,32 @@
+<resources>
+    <string name="search">Search</string>
+    <string name="hint">Species name</string>
+    <string name="clear">Clear search</string>
+    <string name="welcome">Welcome to</string>
+    <string name="brand">Poké Atlas</string>
+    <string name="welcome_message">A pocket guide to Pokémon species.</string>
+    <string name="explore">Explore Pokémon</string>
+    <string name="prompt">Enter all or part of a species name to find its Pokémon and their abilities.</string>
+    <string name="suggestions">Try a search</string>
+    <string name="results">Results for “%1$s”</string>
+    <string name="loading">Finding Pokémon…</string>
+    <string name="loading_more">Loading more…</string>
+    <string name="more">Load more species</string>
+    <string name="end">All matching species shown</string>
+    <string name="no_results">No match for “%1$s”</string>
+    <string name="empty_hint">Check the spelling or try a shorter name.</string>
+    <string name="capture_rate">Capture rate</string>
+    <string name="abilities">Abilities</string>
+    <string name="back">Back to results</string>
+    <string name="no_abilities">No abilities listed</string>
+    <string name="no_pokemon">No Pokémon listed</string>
+    <string name="retry">Retry</string>
+    <string name="offline">Check your connection and try again.</string>
+    <string name="busy">Too many searches. Please try again later.</string>
+    <string name="service">PokéAPI is unavailable. Please try again later.</string>
+    <string name="invalid">The species data could not be read.</string>
+    <string name="species_label">Species</string>
+    <string name="detail">Pokémon details</string>
+    <string name="dex_number">#%1$04d</string>
+    <string name="unsupported_component">This component is unavailable.</string>
+</resources>

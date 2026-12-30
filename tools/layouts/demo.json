@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "pages": [
+    {
+      "pageId": "search",
+      "header": [
+        { "id": "logo", "type": "BRAND" },
+        { "id": "input", "type": "SEARCH_BAR" }
+      ],
+      "modules": [
+        { "id": "tip", "type": "NOTICE", "text": "选一个名称，再点搜索。", "visibility": "IDLE" },
+        { "id": "popular", "type": "SUGGESTIONS", "action": "PREFILL", "examples": ["mew", "ditto", "char"] },
+        { "id": "future", "type": "FUTURE_COMPONENT" },
+        { "id": "intro", "type": "INTRO" },
+        { "id": "title", "type": "RESULTS_TITLE" },
+        { "id": "species", "type": "SPECIES_CARD" },
+        { "id": "progress", "type": "LOADING" },
+        { "id": "retry", "type": "ERROR" },
+        { "id": "nothing", "type": "EMPTY" },
+        { "id": "more", "type": "PAGINATION" }
+      ]
+    },
+    {
+      "pageId": "detail",
+      "header": [{ "id": "back", "type": "BACK" }],
+      "modules": [
+        { "id": "skills", "type": "ABILITIES" },
+        { "id": "hero", "type": "POKEMON_HERO" }
+      ]
+    }
+  ]
+}
